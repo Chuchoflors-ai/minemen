@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+
+<head><head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link href="https://fonts.googleapis.com/css?family=Archivo:500|Open+Sans:300,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100&display=swap"
+          rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Nunito:300,300i,400,400i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+          rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="/vendor/aos/aos.css" rel="stylesheet">
+    <link href="/semantic/transition.min.css" rel="stylesheet">
+    <link href="/semantic/form.min.css" rel="stylesheet">
+    <link href="/semantic/dropdown.min.css" rel="stylesheet">
+    <link href="/semantic/checkbox.min.css" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
+    <link href="/css/bxslider.css" rel="stylesheet">
+    <link href="/img/favicon.ico" rel="icon" type="image/png">
+
+    <meta name="_csrf_header" content="X-CSRF-TOKEN">
+    <meta name="_csrf" content="DX_tXWJrjCzin7LvD-74HnngoLTwDflcNcZlFe2HkpU5KMruOUbaaVpeuU_P-tfWPMPMLBvVjdWSP5txBvdRII-wpaFfTPOL">
+    <title>Home | Minemen Club</title>
+</head></head>
+
+<body class="dark-theme">
+<div class="body">
+    <div class="container-fluid">
+        
+        
+    
+
+    <header class="header" id="header">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="header-top" data-aos="fade-down">
+                    
+
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="header-top-inner">
+                                <div class="col-md-2 col-sm-2">
+                                    <a href="/">
+                                        <div class="logo">
+                                            <img src="/img/logo-smaller.png">
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-md-4 col-sm-4">
+                                    <div class="navbar-nav" id="navbar">
+                                        <div class="nav">
+                                            <ul id="nav-links">
+                                                <i aria-hidden="true" class="mobile-nav-toggle fa fa-close"
+                                                   onclick="mobileNav()"></i>
+                                                <li>
+                                                    <a href="/" id="navigation_">Home</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/leaderboards"
+                                                       id="navigation_leaderboards">Leaderboards</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/staff" id="navigation_staff">Staff</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/support" id="navigation_support">Support</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://store.minemen.club/" id="navigation_store">
+                                                        <span class="store">Store</span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <i aria-hidden="true" class="mobile-nav-toggle fa fa-bars"
+                                       onclick="mobileNav()"></i>
+                                </div>
+                                <div class="col-md-2 col-sm-2">
+                                    <div class="server-status">
+                                        <div class="server-status-inner">
+                                            <div class="icon">
+                                                <i class="fa fa-play"></i>
+                                            </div>
+                                            <div class="text">
+                                                <div class="text-inner">
+                                                    <span>Currently online: <span id="mc-data"></span></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-2 col-sm-2">
+                                    <div class="search-box" id="mobilesearch">
+                                        <i aria-hidden="true" class="mobile-search-toggle fa fa-close"
+                                           onclick="mobileSearch()"></i>
+                                        <input id="search-input" placeholder="Search for a player" type="text"/>
+                                        <button class="btn btn-secondary" type="button">
+                                            <i class="fa fa-search"></i>
+                                        </button>
+                                        <div class="dropdown-menu w-100" id="search-dropdown">
+                                        </div>
+                                    </div>
+                                    <i aria-hidden="true" class="mobile-search-toggle fa fa-search"
+                                       onclick="mobileSearch()"></i>
+                                </div>
+                                <div class="col-md-2 col-sm-2">
+                                    <div class="login-panel">
+                                        <div class="login-panel-inner">
+                                            
+
+                                            
+                                                <a href="/login">
+                                                    <div class="head">
+                                                        <img src="https://skins.mcstats.com/face/steve?size=32">
+                                                    </div>
+                                                    <div class="text">
+                                                        <div class="top">
+                                                            <span>Currently not logged in</span>
+                                                        </div>
+                                                        <div class="bottom">
+                                                            <span><a href="/login">Log in</a></span>
+                                                        </div>
+                                                    </div>
+                                                </a>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="social-menu">
+            <ul>
+                <li>
+                    <a href="https://www.minemen.club/discord" target="_blank"><i class="fab fa-discord"></i></a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/minemen_network?lang=en" target="_blank"><i class="fab fa-twitter"></i></a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/@minemen_club" target="_blank"><i class="fab fa-youtube"></i></a>
+                </li>
+                <li>
+                    <a href="https://www.tiktok.com/@minemen_club" target="_blank"><i class="fab fa-tiktok"></i></a>
+                </li>
+                </li>
+                <li><a class="color-mode-selector"><i class="fas fa-moon"></i></a></li>
+            </ul>
+        </div>
+    </header>
+
+
+        <main class="main-section">
+            <div class="top-introduction">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="introduction-section">
+                            <div class="left-welcome" data-aos="fade-up">
+                                <span>MINEMEN.CLUB</span>
+                                <span class="welcome-text">Welcome to our new website!</span>
+                            </div>
+                            <div class="big-play" data-aos="fade-left">
+                                <span class="play-join">Join Now!</span>
+                                <button class="btn copy-ip-btn" onclick="copyIP()"><span><i class="fa fa-clipboard"></i>Copy IP!</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-section">
+                <div class="news-section-inner">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="news-menu" data-aos="fade-down">
+                                    <ul>
+                                        <li><a class="active">Announcements</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-12 top-posts" data-aos="fade-right">
+                                <div class="news-post-information">
+                                    <div class="news-post-info-top">
+                                        <span>NEWS</span>
+                                    </div>
+                                    <div class="news-post-info-title">
+                                        <span>Latest news</span>
+                                    </div>
+                                    <div class="news-post-info-desc">
+                                        <span>You can find all news, announcements and updates here. Keep up to date on important news for our server!</span>
+                                    </div>
+                                </div>
+                                
+                                    <div>
+    <div class="news-post">
+        <a href="/news/zy2">
+            <div class="post-photo"></div>
+        </a>
+        <div class="post-top-info">
+            <div class="post-author">
+                <div class="author-icon">
+                    <img src="https://skins.mcstats.com/face/eef21b3d-efd2-4a07-abea-2f046f6c47c0?size=32"/>
+                </div>
+                <div class="author-name">
+                    <a href="/player/HiitSayZ"><span>HiitSayZ</span></a>
+                </div>
+            </div>
+            <div class="post-date">
+                <div class="date">
+                    <span><i aria-hidden="true" class="fa fa-calendar"></i> 22-09-2024</span>
+                </div>
+            </div>
+        </div>
+        <div class="news-title">
+            <a href="/news/zy2">
+                <span>Season 8 (9/7/24)</span>
+            </a>
+        </div>
+        <div class="news-description">
+            <span>Season 8 (9/7/24)<br><br>Fireball Royale 11 NEW MAPS<br>Our first 4 Player Queue, with a Pre Game!<br>Goal: Break your opponents' beds and eliminat...</span>
+        </div>
+        <div class="col-md-6">
+            <div class="post-topic">
+                <span>Announcement</span>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="post-read-more">
+                <a href="/news/zy2">
+                    <span><i aria-hidden="true" class="fa fa-circle"></i><i aria-hidden="true" class="fa fa-circle"></i><i
+                            aria-hidden="true" class="fa fa-circle"></i></span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+                                
+                            </div>
+                            <div class="col-lg-12" data-aos="fade-right">
+                                
+                                    
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="leaderboards-section index-page" id="lbs">
+                <div class="leaderboards-section-inner">
+                    <div class="container-fluid">
+                        <div class="col-lg-8">
+                            <div class="leaderboards-panel" data-aos="fade-down">
+                                <div class="leaderboards-title">
+                                    <span>Top ELO</span>
+                                </div>
+                            </div>
+                            <div class="lbs-top-3" data-aos="fade-right">
+                                <div class="lbs-p">
+                                    
+
+                                    <div class="lbs-player">
+                                        <a href="/player/Zaquez">
+                                            <div class="player-skin">
+                                                <img src="https://skins.mcstats.com/face/3a64dcf4-5d71-4664-80bf-4e5c54e41b86?size=64"/>
+                                                <div class="placement-num">
+                                                    <span>2</span>
+                                                </div>
+                                            </div>
+                                            <div class="player-name">
+                                                <span>Zaquez</span>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="lbs-p">
+                                    
+
+                                    <div class="lbs-player">
+                                        <a href="/player/Eronce">
+                                            <div class="player-skin">
+                                                <img src="https://skins.mcstats.com/face/282e1e5a-9c6c-4ace-b041-ba1fe509df10?size=64"/>
+                                                <div class="placement-num">
+                                                    <span>1</span>
+                                                </div>
+                                            </div>
+                                            <div class="player-name">
+                                                <span>Eronce</span>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="lbs-p">
+                                    
+
+                                    <div class="lbs-player">
+                                        <a href="/player/Lorsda">
+                                            <div class="player-skin">
+                                                <img src="https://skins.mcstats.com/face/c68c805f-8d6a-497c-8e8f-0d98325996ae?size=64"/>
+                                                <div class="placement-num">
+                                                    <span>3</span>
+                                                </div>
+                                            </div>
+                                            <div class="player-name">
+                                                <span>Lorsda</span>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="table-wrapper" data-aos="fade-down">
+                                <table class="fl-table">
+                                    <thead>
+                                    <tr>
+                                        <th>Rank</th>
+                                        <th>Player</th>
+                                        <th>ELO</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                    <tr>
+                                        
+
+                                        <td>#1</td>
+                                        <td>
+                                            <a href="/player/Eronce">
+                                                <img
+                                                        src="https://skins.mcstats.com/face/282e1e5a-9c6c-4ace-b041-ba1fe509df10?size=16">
+                                                Eronce
+                                            </a>
+                                        </td>
+                                        <td>2363</td>
+                                    </tr>
+                                    <tr>
+                                        
+
+                                        <td>#2</td>
+                                        <td>
+                                            <a href="/player/Zaquez">
+                                                <img
+                                                        src="https://skins.mcstats.com/face/3a64dcf4-5d71-4664-80bf-4e5c54e41b86?size=16">
+                                                Zaquez
+                                            </a>
+                                        </td>
+                                        <td>2146</td>
+                                    </tr>
+                                    <tr>
+                                        
+
+                                        <td>#3</td>
+                                        <td>
+                                            <a href="/player/Lorsda">
+                                                <img
+                                                        src="https://skins.mcstats.com/face/c68c805f-8d6a-497c-8e8f-0d98325996ae?size=16">
+                                                Lorsda
+                                            </a>
+                                        </td>
+                                        <td>2080</td>
+                                    </tr>
+                                    <tr>
+                                        
+
+                                        <td>#4</td>
+                                        <td>
+                                            <a href="/player/ExpertBot">
+                                                <img
+                                                        src="https://skins.mcstats.com/face/a4a30a61-8fd6-4769-aafe-53ca21b7297b?size=16">
+                                                ExpertBot
+                                            </a>
+                                        </td>
+                                        <td>1907</td>
+                                    </tr>
+                                    <tr>
+                                        
+
+                                        <td>#5</td>
+                                        <td>
+                                            <a href="/player/Grapist">
+                                                <img
+                                                        src="https://skins.mcstats.com/face/34ccc5e3-fd7c-4aa3-b9d0-d40185eaddba?size=16">
+                                                Grapist
+                                            </a>
+                                        </td>
+                                        <td>1870</td>
+                                    </tr>
+                                    <tbody>
+                                </table>
+                            </div>
+                            <button class="btn btn-see-more"><a href="/leaderboards"><span>Show more...</span></a>
+                            </button>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="player-lbs" data-aos="fade-left">
+                                <img src="/img/lbs-player.png">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+    <div class="foooter-inner">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="upper-footer" data-aos="fade-bottom">
+                    <div class="col-md-4">
+                        <div class="left-part-footer">
+                            <img src="/img/mmclogo.png"/>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="footer-menu">
+                            <div class="navbar-nav">
+                                <div class="nav">
+                                    <ul>
+                                        <li><a href="/staff" id="navigationfooter_staff">Staff</a></li>
+                                        <li><a href="/famous" id="navigationfooter_famous">Famous</a></li>
+                                        <li><a href="/support" id="navigationfooter_support">Support</a></li>
+                                        <li><a class="store" href="https://store.minemen.club"
+                                               id="navigationfooter_store">Store</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="footer-social">
+                            <ul>
+                                <li><a href="https://www.minemen.club/discord" target="_blank"><i
+                                        class="fab fa-discord"></i></a></li>
+                                <li><a href="https://twitter.com/minemen_network?lang=en" target="_blank"><i
+                                        class="fab fa-twitter"></i></a></li>
+                                <li><a href="https://www.youtube.com/@minemen_club" target="_blank"><i
+                                        class="fab fa-youtube"></i></a></li>
+                                <li><a href="https://www.tiktok.com/@minemen_club" target="_blank"><i
+                                        class="fab fa-tiktok"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="bottom-footer">
+                    <div class="col-md-12">
+                        <span>© 2015-<span>2026</span> Manthe Industries, LLC. All Rights Reserved.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+    </div>
+</div>
+
+
+<!--    <script crossorigin="anonymous" src="https://kit.fontawesome.com/58b2481927.js"></script>-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-timeago/1.6.7/jquery.timeago.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="/vendor/aos/aos.js"></script>
+    <script src="/js/main.js"></script>
+    <script src="/js/jquery.bxslider.js" type="text/javascript"></script>
+    <script src="/js/search.js"></script>
+    <script src="/semantic/transition.min.js" type="text/javascript"></script>
+    <script src="/semantic/form.min.js" type="text/javascript"></script>
+    <script src="/semantic/dropdown.min.js" type="text/javascript"></script>
+    <script src="/semantic/checkbox.min.js" type="text/javascript"></script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-105388949-1"
+            type="text/javascript"></script>
+    <script type="text/javascript">
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+
+        gtag('config', 'UA-105388949-1');
+
+
+    </script>
+    <script>
+        $(document).ready(() => {
+            $.timeago.settings.allowFuture = true;
+            $.timeago.settings.allowPast = true;
+            $('time.timeago').timeago();
+        })
+
+
+    </script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"b4f446fd7ef54d1db4b2963ccf1d337a","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
